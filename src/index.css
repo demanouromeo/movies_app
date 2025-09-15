@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css?family=Open+Sans&display=swap');
+body{
+  background-color: rgb(15, 1, 24);
+}
